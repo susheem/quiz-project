@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style 4: Warm & Cozy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: linear-gradient(160deg, #fdf6ec 0%, #f5e6d3 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .label {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #fff8f0;
+      border-radius: 20px;
+      padding: 6px 18px;
+      font-size: 13px;
+      font-weight: 500;
+      color: #7c4a1e;
+      box-shadow: 0 2px 8px rgba(124,74,30,0.1);
+      border: 1px solid #f0d9c0;
+    }
+    .card {
+      background: #fffcf8;
+      border-radius: 20px;
+      padding: 44px 40px;
+      max-width: 520px;
+      width: 100%;
+      box-shadow: 0 4px 32px rgba(124,74,30,0.1);
+      border: 1px solid #f0e0cc;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .icon { font-size: 28px; }
+    .title-text { font-family: 'Lora', serif; font-size: 16px; color: #a0693a; font-weight: 600; }
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, #f0d9c0, transparent);
+      margin-bottom: 28px;
+    }
+    .progress {
+      display: flex;
+      gap: 5px;
+      margin-bottom: 28px;
+    }
+    .pip {
+      flex: 1;
+      height: 4px;
+      border-radius: 4px;
+      background: #f0d9c0;
+    }
+    .pip.done { background: #c97d3f; }
+    .pip.active { background: linear-gradient(90deg, #c97d3f, #e8b07a); }
+    h1 {
+      font-family: 'Lora', serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: #3d1f0a;
+      line-height: 1.45;
+      margin-bottom: 28px;
+    }
+    .options { display: flex; flex-direction: column; gap: 10px; }
+    .option {
+      padding: 14px 18px;
+      border-radius: 12px;
+      border: 1.5px solid #f0d9c0;
+      background: #fff;
+      font-size: 15px;
+      color: #5a3218;
+      cursor: pointer;
+      transition: all 0.2s;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .option:hover { border-color: #c97d3f; background: #fff8f0; }
+    .option.selected { border-color: #c97d3f; background: #fff3e6; color: #3d1f0a; font-weight: 500; }
+    .dot {
+      width: 16px; height: 16px;
+      border-radius: 50%;
+      border: 1.5px solid #ddc4a8;
+      flex-shrink: 0;
+    }
+    .option.selected .dot { background: #c97d3f; border-color: #c97d3f; }
+    .footer {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 28px;
+    }
+    .next {
+      background: #c97d3f;
+      color: white;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: inherit;
+    }
+  </style>
+</head>
+<body>
+  <div class="label">Style 4: Warm & Cozy</div>
+  <div class="card">
+    <div class="header">
+      <span class="icon">☕</span>
+      <span class="title-text">What's Your Coffee Personality?</span>
+    </div>
+    <div class="divider"></div>
+    <div class="progress">
+      <div class="pip done"></div>
+      <div class="pip active"></div>
+      <div class="pip"></div>
+      <div class="pip"></div>
+      <div class="pip"></div>
+      <div class="pip"></div>
+    </div>
+    <h1>Your ideal Saturday morning looks like...</h1>
+    <div class="options">
+      <div class="option"><div class="dot"></div> An early hike before anyone else is awake</div>
+      <div class="option selected"><div class="dot"></div> Slow morning, book in hand, no plans</div>
+      <div class="option"><div class="dot"></div> Yoga, journaling, green smoothie</div>
+      <div class="option"><div class="dot"></div> Brunch with friends, the more the merrier</div>
+      <div class="option"><div class="dot"></div> Sleep in — Saturday is sacred</div>
+    </div>
+    <div class="footer">
+      <button class="next">Continue →</button>
+    </div>
+  </div>
+</body>
+</html>

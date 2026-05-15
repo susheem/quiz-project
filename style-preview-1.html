@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style 1: Playful & Colorful</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: linear-gradient(135deg, #f9a8d4, #a5f3fc, #bbf7d0);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .label {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #fff;
+      border-radius: 20px;
+      padding: 6px 18px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #6d28d9;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 28px;
+      padding: 44px 40px;
+      max-width: 520px;
+      width: 100%;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.12);
+      text-align: center;
+    }
+    .emoji { font-size: 52px; margin-bottom: 12px; }
+    .progress {
+      display: flex;
+      gap: 6px;
+      justify-content: center;
+      margin-bottom: 28px;
+    }
+    .dot {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background: #e9d5ff;
+    }
+    .dot.active { background: #a855f7; }
+    h1 {
+      font-size: 22px;
+      font-weight: 900;
+      color: #1e1b4b;
+      margin-bottom: 28px;
+      line-height: 1.3;
+    }
+    .options { display: flex; flex-direction: column; gap: 12px; }
+    .option {
+      padding: 14px 20px;
+      border-radius: 16px;
+      border: 3px solid transparent;
+      background: #faf5ff;
+      font-size: 15px;
+      font-weight: 700;
+      color: #4c1d95;
+      cursor: pointer;
+      transition: all 0.2s;
+      text-align: left;
+    }
+    .option:hover { background: #ede9fe; border-color: #a855f7; transform: scale(1.02); }
+    .option.selected { background: #a855f7; color: white; border-color: #7c3aed; }
+    .tag {
+      display: inline-block;
+      background: linear-gradient(135deg, #f472b6, #a855f7);
+      color: white;
+      font-size: 11px;
+      font-weight: 900;
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <div class="label">Style 1: Playful & Colorful</div>
+  <div class="card">
+    <div class="emoji">☕</div>
+    <div class="tag">Question 2 of 6</div>
+    <div class="progress">
+      <div class="dot active"></div>
+      <div class="dot active"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+    <h1>Your ideal Saturday morning looks like...</h1>
+    <div class="options">
+      <div class="option">🏔️ An early hike before anyone else is awake</div>
+      <div class="option selected">📚 Slow morning, book in hand, no plans</div>
+      <div class="option">🧘 Yoga, journaling, green smoothie</div>
+      <div class="option">🥞 Brunch with friends, the more the merrier</div>
+      <div class="option">😴 Sleep in — Saturday is sacred</div>
+    </div>
+  </div>
+</body>
+</html>

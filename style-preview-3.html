@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style 3: Bold & Dramatic</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Syne', sans-serif;
+      background: #0a0a0a;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .label {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #1a1a1a;
+      border-radius: 20px;
+      padding: 6px 18px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+      border: 1px solid #333;
+    }
+    .card {
+      max-width: 540px;
+      width: 100%;
+    }
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 60px;
+    }
+    .logo { font-size: 18px; font-weight: 800; color: #fff; letter-spacing: -0.5px; }
+    .step { font-size: 13px; color: #555; font-weight: 700; letter-spacing: 0.1em; }
+    .progress {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 60px;
+    }
+    .seg {
+      height: 3px;
+      flex: 1;
+      background: #222;
+      border-radius: 2px;
+    }
+    .seg.done { background: #fff; }
+    .seg.active { background: linear-gradient(90deg, #fff 60%, #333); }
+    h1 {
+      font-size: 32px;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.2;
+      margin-bottom: 40px;
+      letter-spacing: -0.5px;
+    }
+    .options { display: flex; flex-direction: column; gap: 10px; }
+    .option {
+      padding: 18px 22px;
+      border: 1px solid #222;
+      border-radius: 4px;
+      font-size: 15px;
+      font-weight: 700;
+      color: #888;
+      cursor: pointer;
+      transition: all 0.15s;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      letter-spacing: 0.01em;
+    }
+    .option:hover { border-color: #555; color: #fff; }
+    .option.selected { border-color: #fff; color: #fff; background: #111; }
+    .num {
+      font-size: 11px;
+      color: #444;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      width: 20px;
+    }
+    .option.selected .num { color: #888; }
+    .next {
+      margin-top: 40px;
+      background: #fff;
+      color: #000;
+      border: none;
+      padding: 16px 32px;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+      font-family: inherit;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      float: right;
+    }
+  </style>
+</head>
+<body>
+  <div class="label">Style 3: Bold & Dramatic</div>
+  <div class="card">
+    <div class="top">
+      <div class="logo">☕ COFFEE TYPE</div>
+      <div class="step">02 / 06</div>
+    </div>
+    <div class="progress">
+      <div class="seg done"></div>
+      <div class="seg active"></div>
+      <div class="seg"></div>
+      <div class="seg"></div>
+      <div class="seg"></div>
+      <div class="seg"></div>
+    </div>
+    <h1>Your ideal Saturday morning looks like...</h1>
+    <div class="options">
+      <div class="option"><span class="num">A</span> An early hike before anyone else is awake</div>
+      <div class="option selected"><span class="num">B</span> Slow morning, book in hand, no plans</div>
+      <div class="option"><span class="num">C</span> Yoga, journaling, green smoothie</div>
+      <div class="option"><span class="num">D</span> Brunch with friends, the more the merrier</div>
+      <div class="option"><span class="num">E</span> Sleep in — Saturday is sacred</div>
+    </div>
+    <button class="next">Next →</button>
+  </div>
+</body>
+</html>

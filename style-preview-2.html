@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style 2: Minimal & Clean</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #fafafa;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .label {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #fff;
+      border-radius: 20px;
+      padding: 6px 18px;
+      font-size: 13px;
+      font-weight: 500;
+      color: #111;
+      box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+      border: 1px solid #e5e5e5;
+    }
+    .card {
+      max-width: 500px;
+      width: 100%;
+      padding: 20px;
+    }
+    .progress-bar {
+      height: 2px;
+      background: #e5e5e5;
+      border-radius: 2px;
+      margin-bottom: 48px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 33%;
+      background: #111;
+      border-radius: 2px;
+    }
+    .step {
+      font-size: 12px;
+      font-weight: 500;
+      color: #999;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 26px;
+      font-weight: 600;
+      color: #111;
+      line-height: 1.4;
+      margin-bottom: 40px;
+    }
+    .options { display: flex; flex-direction: column; gap: 10px; }
+    .option {
+      padding: 16px 20px;
+      border: 1px solid #e5e5e5;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 400;
+      color: #333;
+      cursor: pointer;
+      transition: all 0.15s;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .option:hover { border-color: #111; color: #111; }
+    .option.selected { border-color: #111; background: #111; color: #fff; }
+    .radio {
+      width: 18px; height: 18px;
+      border-radius: 50%;
+      border: 1.5px solid #ccc;
+      flex-shrink: 0;
+    }
+    .option.selected .radio { background: white; border-color: white; }
+    .option:hover .radio { border-color: #555; }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 40px;
+    }
+    .back { font-size: 14px; color: #999; cursor: pointer; }
+    .next {
+      background: #111;
+      color: white;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: inherit;
+    }
+  </style>
+</head>
+<body>
+  <div class="label">Style 2: Minimal & Clean</div>
+  <div class="card">
+    <div class="progress-bar"><div class="progress-fill"></div></div>
+    <div class="step">Question 2 of 6</div>
+    <h1>Your ideal Saturday morning looks like...</h1>
+    <div class="options">
+      <div class="option"><div class="radio"></div> An early hike before anyone else is awake</div>
+      <div class="option selected"><div class="radio"></div> Slow morning, book in hand, no plans</div>
+      <div class="option"><div class="radio"></div> Yoga, journaling, green smoothie</div>
+      <div class="option"><div class="radio"></div> Brunch with friends, the more the merrier</div>
+      <div class="option"><div class="radio"></div> Sleep in — Saturday is sacred</div>
+    </div>
+    <div class="nav">
+      <span class="back">← Back</span>
+      <button class="next">Continue →</button>
+    </div>
+  </div>
+</body>
+</html>
